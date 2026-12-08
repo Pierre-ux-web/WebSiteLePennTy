@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.lepennty-paimpol.fr/sitemap.xml
