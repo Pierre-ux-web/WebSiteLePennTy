@@ -76,7 +76,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         {"@type": "Question", "name": "Quels sont les horaires de la crêperie Le Penn Ty à Paimpol ?", "acceptedAnswer": {"@type": "Answer", "text": "Le Penn Ty est ouvert du mardi au samedi, de 11h45 à 14h00 et de 18h45 à 21h00. Il est fermé le dimanche et le lundi."}},
-        {"@type": "Question", "name": "Faut-il réserver ?", "acceptedAnswer": {"@type": "Answer", "text": "En été et le week-end, il est conseillé de réserver par téléphone au 02 96 55 11 41."}},
+        {"@type": "Question", "name": "Peut-on réserver une table ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, par téléphone au 02 96 55 11 41, toute l'année sauf en été. En été, les tables sont servies sans réservation, dans l'ordre d'arrivée : venez tôt de préférence."}},
         {"@type": "Question", "name": "Où se garer près du Penn Ty ?", "acceptedAnswer": {"@type": "Answer", "text": "Le parking de la place Gambetta est à environ 150 mètres. La crêperie se trouve dans la rue piétonne des Huit Patriotes, à quelques minutes à pied du port."}},
         {"@type": "Question", "name": "Le restaurant est-il adapté aux enfants et aux personnes à mobilité réduite ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui : chaises hautes, menu enfant, entrée et places assises accessibles en fauteuil roulant."}}
       ]
@@ -169,6 +169,8 @@ nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
 .hours td{padding:9px 0;border-bottom:1px solid #ffffff33}
 .hours td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .hours tr.today td{font-weight:700}
+.resa{margin:-8px 0 22px;font-size:15.5px;color:#fbe9e6}
+.resa b{color:#fff}
 .visit address{font-style:normal;font-size:18px;line-height:1.5;margin-bottom:18px}
 .map{background:#7d1812;border-radius:18px;overflow:hidden}
 .map svg{display:block;width:100%;height:auto}
@@ -222,7 +224,7 @@ footer a{color:#fff}
         <div class="stars"><b>4,6</b><span>sur 5 · 983 avis Google</span></div>
         <span class="open" id="open"><i></i><span id="openTxt">Du mardi au samedi, midi et soir</span></span>
         <div class="cta">
-          <a class="btn light" href="tel:+33296551141">Réserver : 02 96 55 11 41</a>
+          <a class="btn light" href="tel:+33296551141">Appeler : 02 96 55 11 41</a>
           <a class="btn ghost" href="https://maps.app.goo.gl/QGS2rhwLbMkhAVBMA" rel="noopener">Itinéraire</a>
         </div>
       </div>
@@ -345,6 +347,7 @@ footer a{color:#fff}
         <h2 id="t-infos">Horaires et accès</h2>
         <address>Le Penn Ty<br>20 rue des Huit Patriotes<br>22500 Paimpol, Côtes-d'Armor<br><a href="tel:+33296551141">02 96 55 11 41</a></address>
         <table class="hours" aria-label="Horaires d'ouverture"><tbody id="hours"></tbody></table>
+        <p class="resa"><b>Réservation</b> par téléphone toute l'année, sauf en été. En été, service sans réservation, dans l'ordre d'arrivée.</p>
         <div class="cta"><a class="btn light" href="tel:+33296551141">Appeler pour réserver</a><a class="btn ghost" href="https://maps.app.goo.gl/QGS2rhwLbMkhAVBMA" rel="noopener">Ouvrir dans Google Maps</a></div>
       </div>
       <div>
@@ -367,8 +370,8 @@ footer a{color:#fff}
           </svg>
         </div>
         <div class="access">
-          <div><b>En voiture</b>Parking place Gambetta à environ 150 m.</div>
-          <div><b>En train</b>Gare de Paimpol à environ 300 m à pied.</div>
+          <div><b>En voiture</b>Parking place Gambetta à environ 150&nbsp;m.</div>
+          <div><b>En train</b>Gare de Paimpol à environ 300&nbsp;m à pied.</div>
           <div><b>À pied</b>Rue piétonne, à quelques minutes du port de plaisance.</div>
           <div><b>Accessibilité</b>Entrée et places assises accessibles en fauteuil roulant.</div>
         </div>
@@ -380,11 +383,11 @@ footer a{color:#fff}
     <div class="wrap">
       <h2 id="t-faq" style="margin-bottom:18px">Questions fréquentes</h2>
       <details open><summary>Quels sont les horaires de la crêperie ?</summary><p>Le Penn Ty est ouvert du mardi au samedi, de 11h45 à 14h00 et de 18h45 à 21h00. Il est fermé le dimanche et le lundi. Les horaires d'été sont annoncés sur cette page et sur Google.</p></details>
-      <details><summary>Faut-il réserver ?</summary><p>En été et le week-end, la salle se remplit vite : réservez par téléphone au 02 96 55 11 41.</p></details>
+      <details><summary>Peut-on réserver une table ?</summary><p>Oui, par téléphone au 02 96 55 11 41, toute l'année sauf en été. En été, les tables sont servies sans réservation, dans l'ordre d'arrivée : venez tôt de préférence, surtout le soir.</p></details>
       <details><summary>Combien coûte une galette complète ?</summary><p>Comptez environ 9 € pour une complète (jambon, œuf, fromage), et de 7 à 20 € selon les galettes. Le budget moyen est de 20 à 30 € par personne avec dessert et boisson.</p></details>
       <details><summary>Où se garer ?</summary><p>Le parking de la place Gambetta est à environ 150 mètres. La rue des Huit Patriotes est piétonne.</p></details>
       <details><summary>Venez-vous avec des enfants ?</summary><p>Bienvenue : chaises hautes, menu enfant et coupes glacées sont au rendez-vous.</p></details>
-      <details><summary>Quels moyens de paiement acceptez-vous ?</summary><p>Carte bancaire et espèces. Les autres moyens de paiement sont à confirmer au moment de la réservation.</p></details>
+      <details><summary>Quels moyens de paiement acceptez-vous ?</summary><p>Carte bancaire et espèces. Les autres moyens de paiement sont à confirmer sur place.</p></details>
     </div>
   </section>
 </main>
